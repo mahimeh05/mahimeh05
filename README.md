@@ -1,5 +1,5 @@
 # Hi, I am Mahika Mehrotra
-Freshmen, **Artificial Intelligence** major at **UC SANTA BARBARA**
+Freshmen, **Artificial Intelligence** major at **UC SANTA BARBARA**.
 I am interested in AI governance, Human-in-the-Loop ( HITL ) oversight, the intersection of AI & Cybersecurity, and HCI/ Human-AI collaboration 
 ---
 
